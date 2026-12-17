@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or Day One</a>
+</p>
+
+---
+
 # Eng. Amer Karim
 
 Secondary-school student in Egypt, science track, class of 2027. I build engineering and study tools that run in the browser: physics and maths solvers, metrology trainers, mechanical design calculators and 3D simulations. No backend, no accounts, and nothing leaves the device.
